@@ -1,0 +1,11 @@
+# 운영 환경 전용 의존성
+-r requirements-common.txt
+
+# 운영 서버
+gunicorn==21.2.0
+
+# 모니터링
+prometheus-client==0.18.0
+
+# 보안
+cryptography==41.0.7
